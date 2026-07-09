@@ -1,0 +1,25 @@
+# Virtual environment
+env/
+venv/
+envjay/
+*/env/
+*/venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# Environment variables / secrets
+.env
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
